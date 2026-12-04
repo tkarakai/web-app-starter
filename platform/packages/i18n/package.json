@@ -16,7 +16,7 @@
   "dependencies": {
     "@repo/messages": "workspace:*",
     "@web-app-starter/app-config": "workspace:*",
-    "next-intl": "^4.14.9"
+    "next-intl": "^4.16.0"
   },
   "peerDependencies": {
     "next": "^16.4.5",

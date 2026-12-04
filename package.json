@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "engines": {
     "node": ">=24.21 <25"
   },
@@ -101,30 +101,30 @@
     "@peculiar/asn1-schema": "2.11.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "convex": "1.49.0",
-    "next": "16.4.5",
-    "typescript-eslint": "8.72.1",
-    "@hono/node-server": "2.1.6",
-    "@smithy/core": "3.38.1",
-    "ip-address": "10.7.5",
-    "express-rate-limit": "8.7.2",
-    "hono": "4.13.16",
+    "convex": "1.51.0",
+    "next": "16.4.6",
+    "typescript-eslint": "8.74.0",
+    "@hono/node-server": "2.1.11",
+    "@smithy/core": "3.41.1",
+    "ip-address": "10.7.6",
+    "express-rate-limit": "8.7.5",
+    "hono": "4.13.21",
     "sharp": "0.35.5",
-    "undici": "8.12.3",
+    "undici": "8.13.1",
     "better-auth": "1.7.17",
     "@better-auth/core": "1.7.17",
-    "resend": "6.37.0",
-    "@isaacs/nonrecursive-glob-match": "1.0.3"
+    "resend": "6.39.0",
+    "@isaacs/nonrecursive-glob-match": "1.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "24.19.2",
-    "@typescript-eslint/eslint-plugin": "8.72.1",
-    "@typescript-eslint/parser": "8.72.1",
+    "@typescript-eslint/eslint-plugin": "8.74.0",
+    "@typescript-eslint/parser": "8.74.0",
     "eslint": "9.39.5",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.13",
     "typescript": "6.0.3"
   }
 }
