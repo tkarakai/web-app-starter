@@ -16,14 +16,14 @@
   "dependencies": {
     "@repo/messages": "workspace:*",
     "@web-app-starter/app-config": "workspace:*",
-    "next-intl": "^4.14.9"
+    "next-intl": "^4.16.2"
   },
   "peerDependencies": {
     "next": "^16.4.5",
     "react": "^19.3.0"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "^6.0.3"
   }
 }

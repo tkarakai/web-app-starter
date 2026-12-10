@@ -16,7 +16,7 @@
     "@convex-dev/better-auth": "^0.13.0",
     "@web-app-starter/app-config": "workspace:*",
     "better-auth": "~1.7.17",
-    "convex": "^1.49.0",
+    "convex": "^1.51.0",
     "@web-app-starter/agentic": "workspace:*"
   },
   "peerDependencies": {
@@ -25,7 +25,7 @@
     "react-dom": "^19.3.0"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "^6.0.3"
   }
