@@ -13,8 +13,8 @@
     "demo": "bun examples/files.ts"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
-    "@types/node": "^24.19.2",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^24.19.4",
     "typescript": "^6.0.3"
   }
 }
